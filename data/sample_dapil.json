@@ -1,0 +1,31 @@
+{
+  "nama": "Dapil Contoh - Kota X (6 partai, 8 kursi)",
+  "kursi": 8,
+  "ambang_batas_persen": 4,
+  "partai": [
+    {
+      "nama": "Partai A",
+      "suara": 120000
+    },
+    {
+      "nama": "Partai B",
+      "suara": 95000
+    },
+    {
+      "nama": "Partai C",
+      "suara": 78000
+    },
+    {
+      "nama": "Partai D",
+      "suara": 62000
+    },
+    {
+      "nama": "Partai E",
+      "suara": 41000
+    },
+    {
+      "nama": "Partai F",
+      "suara": 18000
+    }
+  ]
+}

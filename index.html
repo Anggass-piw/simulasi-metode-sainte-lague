@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Metode Sainte-Lague - Alokasi Kursi Pemilu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Simulasi Metode Sainte-Lague</h1>
+    <p>Alokasi kursi parlemen dengan pembagi ganjil 1, 3, 5, 7, ... &mdash; metode yang dipakai di Indonesia. Ubah suara partai, ambang batas, dan jumlah kursi, lalu lihat siapa mendapat kursi di setiap tahap.</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel" aria-labelledby="judul-input">
+      <h2 id="judul-input">Input Suara Partai</h2>
+      <p class="dapil" id="judul-dapil">Memuat data dapil...</p>
+      <div class="grid-controls">
+        <label>Jumlah kursi
+          <input id="jumlah-kursi" type="number" min="1" max="120" value="8">
+        </label>
+        <label>Ambang batas parlemen (%)
+          <input id="ambang-batas" type="number" min="0" max="10" step="0.5" value="4">
+        </label>
+      </div>
+      <div id="baris-partai" class="daftar-partai"></div>
+      <div class="aksi">
+        <button id="tombol-tambah" type="button" class="sekunder">+ Tambah partai</button>
+        <button id="tombol-reset" type="button" class="sekunder">Muat ulang data contoh</button>
+        <button id="tombol-hitung" type="button" class="utama">Hitung kursi</button>
+      </div>
+      <p id="ringkasan" class="ringkasan" role="status"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="judul-hasil">
+      <h2 id="judul-hasil">Perolehan Kursi</h2>
+      <div id="grafik-kursi" class="grafik-kursi"></div>
+    </section>
+
+    <section class="panel lebar" aria-labelledby="judul-tabel">
+      <h2 id="judul-tabel">Tabel Pembagi per Tahap</h2>
+      <p class="catatan">Setiap baris adalah satu kursi yang diberikan kepada partai dengan hasil bagi suara / (2 &times; kursi saat ini + 1) terbesar.</p>
+      <div id="tabel-pembagi" class="tabel-wrap"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Metode Sainte-Lague &middot; simulasi edukatif, perhitungan sepenuhnya di browser Anda.</p>
+  </footer>
+
+  <script src="js/sainteLague.js"></script>
+  <script src="js/divisorsTable.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
